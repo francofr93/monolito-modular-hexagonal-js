@@ -1,0 +1,17 @@
+{
+  "name": "reservas-campus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": { "express": "^5.1.0" },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch src/main.js",
+    "test": "node --test",
+    "demo": "node src/demo.js",
+    "start": "node src/main.js",
+    "test:arquitectura": "node --test test/arquitectura.test.js"
+  }
+}
